@@ -11,7 +11,7 @@ I began integrating Action Listeners into the controller classes, ensuring smoot
 I optimized the Email Service Class for better exception handling and improved reliability, ensuring seamless integration with the rest of the application.
 
 09/05/2025:
-Focused on the controller classes, adding necessary event listeners and connecting them with the view components. Performed initial testing to confirm the flow of data and action responses.
+Focused on the controller classes, adding necessary event listeners and connecting them with the view components. Performed initial testing to confirm functionality.
 
 12/05/2025:
 Worked closely with my teammates to finalize the controller classes. We went through the code, performed testing, and resolved any issues that surfaced during integration.
