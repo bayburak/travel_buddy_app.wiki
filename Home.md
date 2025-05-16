@@ -27,4 +27,4 @@ Features: journal entries, interactive map, real‑time sync, cloud storage, ema
 - End Apr — Detailed Design v1 Finalized
 - May 1–12 — Implementation Phase  
 - May 13 — Presentation Completed  
-- May 14–16 — Demo Video & Final Detail Report v2 Finalized**  
+- May 14–16 — Demo Video & Final Detail Report v2 Finalized
