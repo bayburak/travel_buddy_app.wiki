@@ -3,16 +3,15 @@
 ---
 
 ## Meeting 1: Feb 5, 2025  
-1. Brainstorm travel app features  
+1. Brainstorm app features  
 2. Assign roles & responsibilities  
-3. Draft initial project timeline  
-4. Agreed on journal + map + social features  
+3. Agreed on journal + map + social features  
 
 
 ---
 
 ## Meeting 2: Mar 5, 2025  
-1. Reviewed Requirements Report draft  
+1. Reviewed Requirements Report   
 2. Finalized feature list & data model  
 3. Briefly planed UI Design Report   
  
